@@ -9,9 +9,9 @@ on:
   workflow_dispatch:
 
 env:
-  DOCKERHUB_USERNAME: pxlsystemsadvanced
-  BACKEND_IMAGE: pxlsystemsadvanced/lab-backend
-  WEB_IMAGE: pxlsystemsadvanced/lab-web
+  DOCKERHUB_USERNAME: tomcoolpxl
+  BACKEND_IMAGE: tomcoolpxl/lab-backend
+  WEB_IMAGE: tomcoolpxl/lab-web
 
 jobs:
   build-and-push:
